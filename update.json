@@ -1,0 +1,17 @@
+﻿{
+    "version":  "0.1.0",
+    "versionCode":  1,
+    "publishedAt":  "2026-12-01T06:49:29Z",
+    "minSupportedVersion":  "0.1.0",
+    "protocolVersion":  1,
+    "schemaVersion":  1,
+    "mandatory":  false,
+    "notes":  "PQM Meeting Lite 0.1.0. Verify SHA-256 before installing.",
+    "android":  {
+                    "versionCode":  1,
+                    "versionName":  "0.1.0",
+                    "url":  "https://github.com/PhamQuangMien/pqm_meeting/releases/download/v0.1.0/PQM-Meeting-Lite-v0.1.0.apk",
+                    "sha256":  "d6796ac7762dab1e409b5f0ef7603b1bbab123db5df8239faa50d7ec8e9ee46b",
+                    "sizeBytes":  91975143
+                }
+}
