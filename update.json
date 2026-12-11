@@ -1,0 +1,22 @@
+{
+  "version": "0.1.5",
+  "versionCode": 5,
+  "publishedAt": "2026-12-11T09:47:50Z",
+  "minSupportedVersion": "0.1.0",
+  "protocolVersion": 1,
+  "schemaVersion": 1,
+  "mandatory": false,
+  "notes": "PQM Meeting 0.1.5 (Windows): grouped UI, queue management, PhoWhisper Large default, Zipformer/sherpa-onnx and optional DeepFilterNet denoise. Android remains 0.1.4. Verify SHA-256 before installing.",
+  "android": {
+    "versionCode": 5,
+    "versionName": "0.1.4",
+    "url": "https://github.com/PhamQuangMien/pqm_meeting/releases/download/v0.1.4/PQM-Meeting-Lite-v0.1.4-arm64.apk",
+    "sha256": "5bdb3b0e6c2a79bcde9591fd5eb7ef0c410dd832fb63cd4bfe9107d62104d450",
+    "sizeBytes": 21989818
+  },
+  "windows": {
+    "url": "https://github.com/PhamQuangMien/pqm_meeting/releases/download/v0.1.5/PQM-Meeting-Full-Setup-v0.1.5-x64.exe",
+    "sha256": "27e7feaefcf3381f042d3a8747c010e82f347739575788479623f755ec5d5c83",
+    "sizeBytes": 132662444
+  }
+}
